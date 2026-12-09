@@ -1,0 +1,7 @@
+path: C:\Users\fhdgsjfbdjsg\Desktop\PIS_project\PIS_project\dataset
+train: train/images
+val: val/images
+test: test/images
+nc: 1
+names:
+- cow
